@@ -64,14 +64,11 @@ main,
 }
 
 .wordmark-symbol {
-  display: grid;
-  width: 34px;
-  aspect-ratio: 1;
-  place-items: center;
-  border: 1px solid var(--forest);
-  border-radius: 50%;
-  font-family: var(--serif);
-  font-size: 20px;
+  display: block;
+  width: 58px;
+  height: 58px;
+  flex: none;
+  object-fit: cover;
 }
 
 nav {
